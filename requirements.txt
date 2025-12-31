@@ -1,0 +1,4 @@
+# diet-telegram-botnew
+python-telegram-bot==21.6
+flask
+requests
